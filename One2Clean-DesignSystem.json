@@ -1,0 +1,74 @@
+{
+  "$schema": "https://design-tokens.org/schema.json",
+  "name": "One2Clean / Puhastid",
+  "description": "Design system extracted from One2Clean (Puhastid OÜ / GRAF) product sheets. Clean, technical, eco-water brand built around a fresh green palette and the Nunito typeface.",
+  "version": "1.0.0",
+  "color": {
+    "brand": {
+      "primary":        { "$type": "color", "$value": "#24a45b", "$description": "Core brand green — logo, primary buttons, key icons" },
+      "primaryHover":   { "$type": "color", "$value": "#1b7d45", "$description": "Hover/active state for primary green" },
+      "primaryDeep":    { "$type": "color", "$value": "#126536", "$description": "Deep green for headings and emphasis" },
+      "primaryForest":  { "$type": "color", "$value": "#096a4d", "$description": "Teal-leaning forest green for secondary headings" },
+      "accent":         { "$type": "color", "$value": "#e30613", "$description": "GRAF partner red — sparing use for alerts/badges" },
+      "highlight":      { "$type": "color", "$value": "#fff482", "$description": "Soft yellow highlight for callouts (e.g. TASUTA / free)" }
+    },
+    "surface": {
+      "page":        { "$type": "color", "$value": "#ffffff" },
+      "subtle":      { "$type": "color", "$value": "#f7f9f8", "$description": "Off-white panel background" },
+      "greenSoft":   { "$type": "color", "$value": "#eaf6ee", "$description": "Tinted green card background" },
+      "greenSofter": { "$type": "color", "$value": "#ddf1e3", "$description": "Stronger green tint for stat/highlight cards" }
+    },
+    "text": {
+      "default":  { "$type": "color", "$value": "#1c2b23", "$description": "Primary body text — near-black green-charcoal" },
+      "muted":    { "$type": "color", "$value": "#5e6d65", "$description": "Secondary/caption text" },
+      "onBrand":  { "$type": "color", "$value": "#ffffff", "$description": "Text on primary green surfaces" },
+      "heading":  { "$type": "color", "$value": "#126536" }
+    },
+    "border": {
+      "default": { "$type": "color", "$value": "#dfe6e2" },
+      "muted":   { "$type": "color", "$value": "#878787" }
+    }
+  },
+  "typography": {
+    "fontFamily": {
+      "base": { "$type": "fontFamily", "$value": ["Nunito", "system-ui", "-apple-system", "Segoe UI", "Roboto", "sans-serif"] }
+    },
+    "fontWeight": {
+      "light":  { "$type": "fontWeight", "$value": 300 },
+      "regular":{ "$type": "fontWeight", "$value": 400 },
+      "medium": { "$type": "fontWeight", "$value": 500 },
+      "bold":   { "$type": "fontWeight", "$value": 700 }
+    },
+    "scale": {
+      "display": { "$type": "typography", "$value": { "fontFamily": "Nunito", "fontWeight": 700, "fontSize": "32px", "lineHeight": "1.15", "letterSpacing": "-0.01em" }, "$description": "Page / hero titles" },
+      "h1":      { "$type": "typography", "$value": { "fontFamily": "Nunito", "fontWeight": 700, "fontSize": "24px", "lineHeight": "1.2" } },
+      "h2":      { "$type": "typography", "$value": { "fontFamily": "Nunito", "fontWeight": 700, "fontSize": "18px", "lineHeight": "1.25" } },
+      "h3":      { "$type": "typography", "$value": { "fontFamily": "Nunito", "fontWeight": 600, "fontSize": "15px", "lineHeight": "1.3" } },
+      "bodyLg":  { "$type": "typography", "$value": { "fontFamily": "Nunito", "fontWeight": 400, "fontSize": "15px", "lineHeight": "1.5" } },
+      "body":    { "$type": "typography", "$value": { "fontFamily": "Nunito", "fontWeight": 400, "fontSize": "13px", "lineHeight": "1.5" } },
+      "caption": { "$type": "typography", "$value": { "fontFamily": "Nunito", "fontWeight": 500, "fontSize": "11px", "lineHeight": "1.4", "letterSpacing": "0.01em" } },
+      "stat":    { "$type": "typography", "$value": { "fontFamily": "Nunito", "fontWeight": 700, "fontSize": "20px", "lineHeight": "1.1" }, "$description": "Large numeric stat values (e.g. 3–5 inimest)" }
+    }
+  },
+  "spacing": {
+    "0": { "$type": "dimension", "$value": "0px" },
+    "1": { "$type": "dimension", "$value": "4px" },
+    "2": { "$type": "dimension", "$value": "8px" },
+    "3": { "$type": "dimension", "$value": "12px" },
+    "4": { "$type": "dimension", "$value": "16px" },
+    "5": { "$type": "dimension", "$value": "24px" },
+    "6": { "$type": "dimension", "$value": "32px" },
+    "8": { "$type": "dimension", "$value": "48px" },
+    "10": { "$type": "dimension", "$value": "64px" }
+  },
+  "radius": {
+    "sm":   { "$type": "dimension", "$value": "4px" },
+    "md":   { "$type": "dimension", "$value": "8px" },
+    "lg":   { "$type": "dimension", "$value": "12px" },
+    "pill": { "$type": "dimension", "$value": "999px" }
+  },
+  "shadow": {
+    "card": { "$type": "shadow", "$value": { "color": "rgba(18,101,54,0.10)", "offsetX": "0px", "offsetY": "2px", "blur": "10px", "spread": "0px" } },
+    "raised": { "$type": "shadow", "$value": { "color": "rgba(18,101,54,0.16)", "offsetX": "0px", "offsetY": "6px", "blur": "20px", "spread": "0px" } }
+  }
+}

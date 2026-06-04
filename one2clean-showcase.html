@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>One2Clean Design System</title>
+<link rel="stylesheet" href="one2clean-theme.css">
+<style>
+  body { margin: 0; padding: 40px; background: var(--o2c-surface-subtle); }
+  .wrap { max-width: 920px; margin: 0 auto; display: grid; gap: 28px; }
+  .row { display: flex; gap: 16px; flex-wrap: wrap; }
+  .swatch { width: 110px; }
+  .swatch .chip { height: 64px; border-radius: var(--o2c-radius-md); border: 1px solid rgba(0,0,0,.05); }
+  .swatch small { display:block; margin-top:6px; font-size:11px; color: var(--o2c-text-muted); }
+  .panel { background:#fff; border:1px solid var(--o2c-border); border-radius: var(--o2c-radius-lg); padding: 24px; box-shadow: var(--o2c-shadow-card); }
+  .grid3 { display:grid; grid-template-columns: repeat(3,1fr); gap:16px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="panel">
+    <div class="o2c-badge">Puhastid OÜ · GRAF</div>
+    <h1 class="o2c-display" style="margin-top:10px;">Bioloogiline reoveepuhasti</h1>
+    <p style="color:var(--o2c-text-muted);max-width:60ch;">One2Clean design system — extracted from the product sheets. A fresh, technical eco-water brand built on green and Nunito.</p>
+    <div class="row" style="margin-top:8px;">
+      <button class="o2c-btn">Loe lähemalt</button>
+      <button class="o2c-btn o2c-btn--outline">Võta ühendust</button>
+      <span class="o2c-badge o2c-badge--free" style="align-self:center;">TASUTA hooldus</span>
+      <span class="o2c-badge o2c-badge--alert" style="align-self:center;">NB!</span>
+    </div>
+  </header>
+
+  <section>
+    <div class="o2c-section-title" style="margin-bottom:14px;">Color palette</div>
+    <div class="row">
+      <div class="swatch"><div class="chip" style="background:#24a45b"></div><small>Primary #24a45b</small></div>
+      <div class="swatch"><div class="chip" style="background:#1b7d45"></div><small>Hover #1b7d45</small></div>
+      <div class="swatch"><div class="chip" style="background:#126536"></div><small>Deep #126536</small></div>
+      <div class="swatch"><div class="chip" style="background:#096a4d"></div><small>Forest #096a4d</small></div>
+      <div class="swatch"><div class="chip" style="background:#e30613"></div><small>Accent #e30613</small></div>
+      <div class="swatch"><div class="chip" style="background:#fff482"></div><small>Highlight #fff482</small></div>
+      <div class="swatch"><div class="chip" style="background:#eaf6ee"></div><small>Green soft</small></div>
+      <div class="swatch"><div class="chip" style="background:#ddf1e3"></div><small>Green softer</small></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="o2c-section-title" style="margin-bottom:14px;">Stat cards</div>
+    <div class="grid3">
+      <div class="o2c-card o2c-card--stat"><div class="o2c-stat-label">Soovituslik kasutus</div><div class="o2c-stat-value">3–5 inimest</div></div>
+      <div class="o2c-card o2c-card--stat"><div class="o2c-stat-label">Maht</div><div class="o2c-stat-value">450 l/ööpäevas</div></div>
+      <div class="o2c-card o2c-card--stat"><div class="o2c-stat-label">Hooldus</div><div class="o2c-stat-value">1 kord (2700 l)</div></div>
+    </div>
+  </section>
+
+  <section class="panel">
+    <div class="o2c-section-title" style="margin-bottom:14px;">Miks valida One2Clean?</div>
+    <div class="grid3">
+      <div class="o2c-check">Tõhusaim protsess</div>
+      <div class="o2c-check">Vähem hoolduse vajadus</div>
+      <div class="o2c-check">Kompaktne lahendus</div>
+      <div class="o2c-check">Müstiliselt kasutusvalmis</div>
+      <div class="o2c-check">Vesi puhas 99%</div>
+      <div class="o2c-check">Lihtne paigaldus</div>
+    </div>
+  </section>
+
+</div>
+</body>
+</html>
